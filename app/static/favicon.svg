@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ReqGuard AI icon">
+  <rect width="64" height="64" rx="14" fill="#ece9e2"/>
+  <rect x="7" y="7" width="50" height="50" rx="12" fill="#ca5a34"/>
+  <path d="M18 34h8l4-10 4 20 4-10h8" fill="none" stroke="#f8f7f3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
